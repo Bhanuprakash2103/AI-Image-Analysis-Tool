@@ -64,8 +64,8 @@ cd AI-Based-Image-Analysis-Tool-for-Smile-Age-Prediction_August_2025
 ##  Backend Setup
 
 cd backend
-pip install -r requirements.txt
 venv\Scripts\activate
+pip install -r requirements.txt
 uvicorn server:app --reload
 
 
